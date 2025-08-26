@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valley Wide Plus - Arizona's Premier Dump Truck & Cement Mixer Network</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1E3A8A',
+                        secondary: '#3B82F6',
+                        accent: '#F59E0B'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-primary text-white sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold">
+                <i class="fas fa-truck text-accent mr-2"></i>
+                Valley Wide Plus
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#services" class="hover:text-accent transition">Services</a>
+                <a href="#pricing" class="hover:text-accent transition">Pricing</a>
+                <a href="#contact" class="hover:text-accent transition">Contact</a>
+                <button class="bg-accent text-black px-4 py-2 rounded font-semibold hover:bg-yellow-400 transition" onclick="openModal('book')">
+                    Book Now
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary to-secondary text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-6">Arizona's Premier Dump Truck & Cement Mixer Network</h1>
+            <p class="text-xl mb-8">Connect with professional dump truck and cement mixer operators in Phoenix and Tucson. Get instant quotes, track deliveries, and scale your projects.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-accent text-black px-8 py-3 rounded-lg font-semibold hover:bg-yellow-400 transition" onclick="openModal('book')">
+                    <i class="fas fa-truck mr-2"></i>Book Equipment
+                </button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-primary transition" onclick="openModal('operator')">
+                    <i class="fas fa-user-plus mr-2"></i>Join as Operator
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">Our Services</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <i class="fas fa-truck text-4xl text-primary mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Dump Trucks</h3>
+                    <p>Professional dump truck services for gravel, sand, dirt, debris, and demolition materials with experienced operators.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <i class="fas fa-cog text-4xl text-primary mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Cement Mixers</h3>
+                    <p>Ready-mix concrete delivery for foundation pours, driveways, sidewalks, and large commercial projects.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <i class="fas fa-clock text-4xl text-primary mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">24/7 Booking</h3>
+                    <p>Book equipment online or call anytime. Real-time availability and instant confirmations via SMS.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <i class="fas fa-map-marker-alt text-4xl text-primary mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Real-Time Tracking</h3>
+                    <p>Track your equipment delivery with GPS updates and receive SMS notifications throughout the process.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-primary text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-8">Ready to Get Started?</h2>
+            <p class="text-xl mb-8">Contact us for immediate equipment dispatch across Arizona</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+                <a href="tel:+15204836508" class="bg-accent text-black px-8 py-3 rounded-lg font-semibold hover:bg-yellow-400 transition">
+                    <i class="fas fa-phone mr-2"></i>(520) 483-6508
+                </a>
+                <a href="/cdn-cgi/l/email-protection#4e382f22222b3739272a2b3e223b3d0e213b3a22212125602d2123" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-primary transition">
+                    <i class="fas fa-envelope mr-2"></i><span class="__cf_email__" data-cfemail="4a3c2b26262f333d232e2f3a263f390a253f3e2625252164292527">[email&#160;protected]</span>
+                </a>
+            </div>
+            <p class="text-blue-200">24/7 Dispatch • Phoenix & Tucson Coverage • Licensed & Insured Operators</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <div class="text-2xl font-bold mb-4">
+                <i class="fas fa-truck text-accent mr-2"></i>
+                Valley Wide Plus
+            </div>
+            <p class="mb-4">Arizona's Premier Dump Truck & Cement Mixer Network</p>
+            <p>&copy; 2024 Valley Wide Plus. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookModal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-lg p-8 max-w-md w-full">
+                <h3 class="text-2xl font-bold mb-4">Request Equipment</h3>
+                <form onsubmit="submitBooking(event)">
+                    <div class="mb-4">
+                        <label class="block text-sm font-medium mb-2">Equipment Type</label>
+                        <select class="w-full p-2 border rounded" required>
+                            <option value="">Select Equipment</option>
+                            <option value="dump-truck">Dump Truck</option>
+                            <option value="cement-mixer">Cement Mixer</option>
+                        </select>
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-sm font-medium mb-2">Company Name</label>
+                        <input type="text" class="w-full p-2 border rounded" required>
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-sm font-medium mb-2">Contact Name</label>
+                        <input type="text" class="w-full p-2 border rounded" required>
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-sm font-medium mb-2">Phone Number</label>
+                        <input type="tel" class="w-full p-2 border rounded" required>
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-sm font-medium mb-2">Project Location</label>
+                        <input type="text" class="w-full p-2 border rounded" placeholder="Address in Phoenix or Tucson area" required>
+                    </div>
+                    <div class="flex gap-4">
+                        <button type="submit" class="bg-primary text-white px-4 py-2 rounded hover:bg-blue-700">
+                            Submit Request
+                        </button>
+                        <button type="button" onclick="closeModal('book')" class="bg-gray-300 text-gray-700 px-4 py-2 rounded hover:bg-gray-400">
+                            Cancel
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        function openModal(type) {
+            document.getElementById(type + 'Modal').classList.remove('hidden');
+        }
+
+        function closeModal(type) {
+            document.getElementById(type + 'Modal').classList.add('hidden');
+        }
+
+        function submitBooking(event) {
+            event.preventDefault();
+            alert('Thank you for your equipment request! We will contact you within 15 minutes with availability and pricing.');
+            closeModal('book');
+        }
+    </script>
+</body>
+</html>
